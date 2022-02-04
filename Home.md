@@ -14,3 +14,7 @@ I try my best to update the topics with examples using jsfiddle.
 
 3.
 **[Constructor in Javascript](https://jsfiddle.net/webdevanuj/re094o3z/)**
+
+4. 
+**[Console Log Interview questions](https://jsfiddle.net/webdevanuj/2vjsgb4L/)**
+
